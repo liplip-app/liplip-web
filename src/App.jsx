@@ -6,8 +6,13 @@ function App() {
     <div className="min-h-screen flex items-center justify-center bg-slate-950">
       <div className="text-center space-y-4">
         <h1 className="text-5xl font-bold text-white">
-          LipLip
+          LipLip Front-end
         </h1>
+
+
+
+
+
 
         <p className="text-lg text-slate-300">
           Frontend Environment is Ready!
